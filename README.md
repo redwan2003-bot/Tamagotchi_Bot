@@ -1,5 +1,9 @@
 <div align="center">
 
+  <img src="assets/miso_wordmark.jpg" alt="MISO_BOT" width="75%" />
+
+  <br/>
+
   <img src="assets/miso_hero_banner.jpg" alt="Miso Holographic Desktop Tamagotchi" width="100%" />
 
   # (=^･ω･^=)ﾉ  Meet **Miso** — Your Pocket-Sized Hologram Kitty
