@@ -8,11 +8,6 @@
 
 </div>
 
-<p align="center">
-  <img src="assets/enclosure_iso.png" alt="Miso 3D Enclosure" width="46%" />
-  <img src="assets/enclosure_section.png" alt="Miso Cross-Section" width="46%" />
-</p>
-
 ---
 
 ## Features
