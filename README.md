@@ -1,6 +1,12 @@
-# Miso — Holographic Desktop Tamagotchi
+<div align="center">
 
-A minimalist, USB-C powered **Pepper's Ghost holographic desktop companion** built with an **ESP32-C3 SuperMini**, a **1.8" ST7735S TFT display**, an **INMP441 I2S MEMS microphone**, and a **4-part support-free 3D-printed enclosure**.
+  <img src="assets/miso_hero_banner.jpg" alt="Miso Holographic Desktop Tamagotchi" width="100%" />
+
+  # (=^･ω･^=)ﾉ  Meet **Miso** — Your Pocket-Sized Hologram Kitty
+
+  *A tiny floating Pepper's Ghost desktop companion that sleeps on your desk and wakes up with hearts when you call her name.*
+
+</div>
 
 <p align="center">
   <img src="assets/enclosure_iso.png" alt="Miso 3D Enclosure" width="46%" />
