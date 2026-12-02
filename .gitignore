@@ -1,0 +1,18 @@
+# PlatformIO build artifacts
+firmware/.pio/
+.pio/
+
+# Local OpenSCAD binary & temp files
+cad/openscad_bin/
+cad/stl/
+*.scad.bak
+
+# Python & OS junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
